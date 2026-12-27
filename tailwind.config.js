@@ -1,0 +1,1 @@
+export default {content:['./index.html','./src/**/*.{js,jsx}'],darkMode:'class',theme:{extend:{colors:{ink:'#14121c',panel:'#1e1b2a',paper:'#f7f7fb',brand:'#6d4aff',pop:'#ff8a4c'},fontFamily:{head:['Sora','sans-serif'],body:['Manrope','sans-serif']}}}};

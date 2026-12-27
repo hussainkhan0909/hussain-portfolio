@@ -1,0 +1,11 @@
+import express from 'express';
+import login from './api/login.js';
+import data from './api/data.js';
+import image from './api/image.js';
+const app=express();
+app.disable('x-powered-by');
+app.use(express.json({limit:'3mb'}));
+app.all('/api/login',login);
+app.all('/api/data',data);
+app.all('/api/image',image);
+app.listen(3001,()=>console.log('API on http://localhost:3001'));

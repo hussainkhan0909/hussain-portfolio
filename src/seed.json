@@ -1,0 +1,14 @@
+{"profile":{"name":"Hussain Khan","title":"Full-Stack Software Engineer | AI/ML Engineer | Android App Developer","email":"hk83300730@gmail.com","phone":"+92 370 5570242","location":"Sakhakot, Malakand, KPK, Pakistan","github":"github.com/hussainkhan0909","linkedin":"linkedin.com/in/hussain-khan","summary":"Software developer building full-stack web apps, Android apps and LLM-powered products with JavaScript, TypeScript, React, Node.js and Python.","photo":""},
+"featured":[
+{"id":101,"title":"Hezon Assessment AI Team Agent","desc":"AI-assisted Jira issue analysis with a FastAPI backend, a Forge-based Jira interface and approval-based Jira updates.","tech":"Atlassian Forge, Jira, Rovo, React, FastAPI, Python, Groq","image":"hezon"},
+{"id":102,"title":"RAG Document Q&A","desc":"PDF ingestion, multilingual embeddings and semantic retrieval for LLM-assisted answers.","tech":"Python, LangChain, Sentence-Transformers, ChromaDB","image":"rag"}],
+"experience":[
+{"id":201,"role":"Full-Stack & Mobile Developer","place":"Freelance, Remote","date":"Jan 2025 – Present","points":"Develop full-stack web apps with backend APIs and database-connected features.\nBuild e-commerce and e-learning features with Stripe and PayPal checkout.\nDevelop Android apps with React Native and integrate REST APIs.","tech":"React, Node.js, TypeScript, React Native"},
+{"id":202,"role":"Full-Stack Developer Intern","place":"Aptura Tech Solutions","date":"May – June 2026","points":"Completed an intensive full-stack development program.\nBuilt responsive applications with database-connected features.","tech":"Frontend, Backend, Databases"}],
+"education":[
+{"id":301,"name":"Certificate in Cyber Security","from":"Zynex Solutions","date":"Jan – Jul 2026"},
+{"id":302,"name":"Diploma in Web Development","from":"Board of Technical Education","date":"2024 – 2025"},
+{"id":303,"name":"Higher Secondary School Certificate (FSc)","from":"GHSS Sakhakot, BISE Malakand","date":""}],
+"certifications":[
+{"id":401,"name":"Full-Stack Development Certificate","from":"Aptura Tech Solutions","date":"2026"},
+{"id":402,"name":"Web Application Security & OWASP","from":"Cyber Security Center","date":"2026"}]}

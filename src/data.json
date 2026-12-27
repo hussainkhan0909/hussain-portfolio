@@ -1,0 +1,15 @@
+{"projects":[
+{"id":3,"title":"Advanced LLM Chatbot","desc":"Context-aware, prompt-driven conversations.","tech":"LLMs, Prompt Engineering","link":""},
+{"id":4,"title":"E-Commerce Platform","desc":"Product catalogue, checkout and online payments.","tech":"Laravel, React, MySQL, Stripe, PayPal","link":""},
+{"id":5,"title":"E-Learning Platform (LMS)","desc":"Role-based access, course management and progress tracking.","tech":"Node.js, React, Tailwind, MongoDB","link":""},
+{"id":6,"title":"Inventory Management System","desc":"Stock tracking and business workflow management.","tech":"Full-Stack","link":""}],
+"skills":[
+{"id":1,"group":"Languages","items":"JavaScript, TypeScript, Python, Java, PHP, SQL"},
+{"id":2,"group":"Web & Mobile","items":"React, React Native, HTML, CSS, Bootstrap, Tailwind CSS"},
+{"id":3,"group":"Backend & APIs","items":"Node.js, Express, FastAPI, Laravel, REST APIs"},
+{"id":4,"group":"Databases","items":"PostgreSQL, MySQL, MongoDB, ChromaDB, FAISS"},
+{"id":5,"group":"AI / ML","items":"LLMs, RAG, Agentic AI, AI Agents, Prompt Engineering, Embeddings, Semantic Search"},
+{"id":6,"group":"AI Frameworks","items":"LangChain, LangGraph, Hugging Face, Sentence-Transformers"},
+{"id":7,"group":"Cloud & DevOps","items":"AWS, Deployment, Docker, Git, GitHub"},
+{"id":8,"group":"AI Coding Tools","items":"Cursor, Claude Code"},
+{"id":9,"group":"Cyber Security","items":"OWASP Top 10, SQL Injection, XSS, CSRF, Burp Suite, Nmap, OSINT, Kali Linux"}]}
