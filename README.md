@@ -1,56 +1,82 @@
-﻿# Hussain Khan | Full-Stack Developer
+# Hussain Khan — Full-Stack Developer
 
-Welcome to my professional developer portfolio.
+Professional portfolio showcasing my software engineering projects, technical skills, experience, and professional journey.
 
-## About Me
-I am a Full-Stack Developer with 4+ years of software development experience. I build modern web applications, backend systems, and AI-powered solutions.
+## About
 
-## Technical Skills
+I'm a Full-Stack Developer with 4+ years of experience building modern web applications, backend systems, and AI-powered solutions.
 
-- Frontend: React.js, JavaScript, Tailwind CSS, Vite
+## Tech Stack
+
+- Frontend: React.js, JavaScript, React Router, Tailwind CSS, Vite
 - Backend: Node.js, Express.js, Python, FastAPI
 - Database: MongoDB, PostgreSQL
-- AI: RAG, Embeddings, LLM Applications
+- Authentication: JWT
 - Tools: Git, GitHub, Docker
+- AI: LLMs, RAG, AI-powered applications
 
-## Portfolio Features
+## Features
 
-- Responsive design
-- Dark and light themes
-- Projects showcase
-- Skills and experience
+- Responsive portfolio design
+- Projects and featured work
+- Skills and experience sections
 - Education and certifications
+- Dark/light theme
 - Admin authentication
 - Dynamic content management
-- MongoDB integration
-- Image upload
+- MongoDB-backed content storage
+- Image upload functionality
+- Login attempt rate limiting
 
-## Installation
+## Getting Started
 
-1. Clone the repository:
-   `git clone https://github.com/hussainkhan0909/hussain-portfolio.git`
+### 1. Clone repository
 
-2. Install dependencies:
-   `npm install`
+```bash
+git clone https://github.com/hussainkhan0909/hussain-portfolio.git
+cd hussain-portfolio
+```
 
-3. Copy `.env.example` to `.env` and configure your credentials.
+### 2. Install dependencies
 
-4. Start frontend:
-   `npm run dev`
+```bash
+npm install
+```
 
-5. Start backend in another terminal:
-   `npm run dev:api`
+### 3. Configure environment variables
 
-6. Production build:
-   `npm run build`
+Copy `.env.example` to `.env` and configure:
+
+- `MONGODB_URI`
+- `ADMIN_EMAIL`
+- `ADMIN_PASSWORD`
+- `JWT_SECRET`
+
+Never commit your actual `.env` file.
+
+### 4. Start frontend
+
+```bash
+npm run dev
+```
+
+### 5. Start backend
+
+```bash
+npm run dev:api
+```
+
+Backend runs locally on port 3001.
+
+### 6. Production build
+
+```bash
+npm run build
+```
 
 ## Security
 
-Never commit your actual `.env` file or expose credentials publicly.
-
-## Connect
-
-GitHub: https://github.com/hussainkhan0909
-
----
-Made by Hussain Khan
+- Environment-based secrets
+- JWT authentication
+- Protected content management endpoints
+- Login attempt rate limiting
